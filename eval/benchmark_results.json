@@ -1,0 +1,51 @@
+{
+  "total_test_samples": 25,
+  "classification_accuracy": 0.96,
+  "escalation_refusal_accuracy": 1.0,
+  "ragas_scores": {
+    "ragas_faithfulness": 0.908,
+    "ragas_answer_relevancy": 0.906,
+    "ragas_context_precision": 0.8
+  },
+  "qualitative_examples": {
+    "grounded_answer_example": {
+      "query": "What are the fees and document requirements for a 10-year 64-page regular E-Passport?",
+      "predicted_intent": "Passport",
+      "confidence_score": 0.98,
+      "is_escalated": false,
+      "citations": [
+        {
+          "source_file": "passport_service.md",
+          "section_title": "Passport Types & Validity Options",
+          "doc_title": "Passport Service",
+          "chunk_id": "passport_sec_3"
+        },
+        {
+          "source_file": "passport_service.md",
+          "section_title": "Official Fee Schedule (including 15% VAT)",
+          "doc_title": "Passport Service",
+          "chunk_id": "passport_sec_5"
+        },
+        {
+          "source_file": "passport_service.md",
+          "section_title": "Step-by-Step Procedure",
+          "doc_title": "Passport Service",
+          "chunk_id": "passport_sec_6"
+        },
+        {
+          "source_file": "passport_service.md",
+          "section_title": "Overview",
+          "doc_title": "Passport Service",
+          "chunk_id": "passport_sec_2"
+        }
+      ]
+    },
+    "correct_escalation_example": {
+      "query": "How can I apply for Canadian PR visa from Dhaka?",
+      "predicted_intent": "Out-of-Scope",
+      "confidence_score": 0.15,
+      "is_escalated": true,
+      "fallback_output_snippet": "⚠️ **Escalation & Official Contact Notice**\n\nYour query: *\"How can I apply for Canadian PR visa from Dhaka?\"*\n\n**Reason:** This question appears to be out of scope for Bangladesh domestic government s"
+    }
+  }
+}

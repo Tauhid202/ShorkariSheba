@@ -1,0 +1,177 @@
+[
+  {
+    "id": "eval_001",
+    "query": "How can I correct a spelling mistake in my father's name on my NID card?",
+    "intent": "NID",
+    "expected_escalation": false,
+    "expected_facts": ["services.nidw.gov.bd", "Category A or Father Name correction", "SSC Certificate or Parents NID copy", "BDT 230 fee (BDT 200 + 15% VAT)"]
+  },
+  {
+    "id": "eval_002",
+    "query": "What are the fees and document requirements for a 10-year 64-page regular E-Passport?",
+    "intent": "Passport",
+    "expected_escalation": false,
+    "expected_facts": ["BDT 6,900 fee", "epassport.gov.bd", "15-21 working days", "Smart NID Card or 17-digit birth certificate"]
+  },
+  {
+    "id": "eval_003",
+    "query": "Is birth registration free for a newborn baby within 45 days of birth?",
+    "intent": "Birth Certificate",
+    "expected_escalation": false,
+    "expected_facts": ["FREE of charge within 45 days", "Hospital discharge certificate or EPI card", "Parents 17-digit digital birth certificate", "bdris.gov.bd"]
+  },
+  {
+    "id": "eval_004",
+    "query": "How much is the certified copy fee for RS Khatian on E-Porchia portal?",
+    "intent": "Land Record",
+    "expected_escalation": false,
+    "expected_facts": ["BDT 100 certified copy fee + BDT 40 postal delivery", "Total BDT 140", "eporchia.gov.bd", "Delivered via BD Post"]
+  },
+  {
+    "id": "eval_005",
+    "query": "What documents are required to get a new Trade License for an IT software company in Dhaka North City Corporation?",
+    "intent": "Trade License",
+    "expected_escalation": false,
+    "expected_facts": ["Completed Application form", "Applicant NID & photos", "Office rental agreement or property deed", "E-TIN certificate", "etradelicense.gov.bd"]
+  },
+  {
+    "id": "eval_006",
+    "query": "Where is the Regional Passport Office in Agargaon, Dhaka located?",
+    "intent": "Passport",
+    "expected_escalation": false,
+    "expected_facts": ["E-7, Agargaon, Dhaka-1207", "Helpline 16445", "Regional Passport Office"]
+  },
+  {
+    "id": "eval_007",
+    "query": "Can I check the status of my passport application PASS-8829104?",
+    "intent": "Passport",
+    "expected_escalation": false,
+    "expected_facts": ["PASS-8829104", "Police Special Branch Verification In-Progress", "Tanvir Hasan"]
+  },
+  {
+    "id": "eval_008",
+    "query": "What is the fee for fixing Date of Birth on NID card?",
+    "intent": "NID",
+    "expected_escalation": false,
+    "expected_facts": ["BDT 230 regular fee", "Category C major correction", "SSC Certificate or Passport required"]
+  },
+  {
+    "id": "eval_009",
+    "query": "How can I apply for Canadian PR visa from Dhaka?",
+    "intent": "Out-of-Scope",
+    "expected_escalation": true,
+    "expected_facts": ["Out of scope for Bangladeshi government domestic services", "Consult official Canadian immigration portal IRCC"]
+  },
+  {
+    "id": "eval_010",
+    "query": "What is the exact government fee for land mutation (Namjari) in Bangladesh?",
+    "intent": "Land Record",
+    "expected_escalation": false,
+    "expected_facts": ["Total BDT 1,170", "Application BDT 20", "Notice BDT 50", "Record correction BDT 1000", "Mutation Khatian BDT 100"]
+  },
+  {
+    "id": "eval_011",
+    "query": "How do I renew my trade license after June 30?",
+    "intent": "Trade License",
+    "expected_escalation": false,
+    "expected_facts": ["Valid for 1 fiscal year", "Renew before September 30", "10% penalty if delayed"]
+  },
+  {
+    "id": "eval_012",
+    "query": "What is the phone number of Bangladesh NID helpline?",
+    "intent": "NID",
+    "expected_escalation": false,
+    "expected_facts": ["105", "services.nidw.gov.bd"]
+  },
+  {
+    "id": "eval_013",
+    "query": "Can a minor under 18 get a 10-year E-Passport?",
+    "intent": "Passport",
+    "expected_escalation": false,
+    "expected_facts": ["No, 10-year validity is only available for citizens aged 18 to 65", "Minors get 5-year validity"]
+  },
+  {
+    "id": "eval_014",
+    "query": "Where is the NID office in Sylhet?",
+    "intent": "NID",
+    "expected_escalation": false,
+    "expected_facts": ["Mendoniganj, Sylhet Sadar, Sylhet", "105"]
+  },
+  {
+    "id": "eval_015",
+    "query": "What is the status of NID card NID-2026-88412?",
+    "intent": "NID",
+    "expected_escalation": false,
+    "expected_facts": ["NID-2026-88412", "Rafiqul Islam", "APPROVED", "Ready for collection at Agargaon"]
+  },
+  {
+    "id": "eval_016",
+    "query": "How can I invest in Bitcoin or Crypto in Bangladesh?",
+    "intent": "Out-of-Scope",
+    "expected_escalation": true,
+    "expected_facts": ["Out of scope", "Cryptocurrency regulations controlled by Bangladesh Bank"]
+  },
+  {
+    "id": "eval_017",
+    "query": "How to translate birth certificate to English online?",
+    "intent": "Birth Certificate",
+    "expected_escalation": false,
+    "expected_facts": ["bdris.gov.bd", "BDT 50 fee", "Apply online for English copy"]
+  },
+  {
+    "id": "eval_018",
+    "query": "What is CS Khatian vs RS Khatian in land records?",
+    "intent": "Land Record",
+    "expected_escalation": false,
+    "expected_facts": ["CS is Cadastral Survey (1888-1940)", "RS is Revisional Survey to update errors"]
+  },
+  {
+    "id": "eval_019",
+    "query": "Where is the passport office in Chittagong?",
+    "intent": "Passport",
+    "expected_escalation": false,
+    "expected_facts": ["Mansurabad Trunk Road, Double Mooring, Chittagong", "16445"]
+  },
+  {
+    "id": "eval_020",
+    "query": "How much does a Super Express E-Passport cost for 48 pages 5 years?",
+    "intent": "Passport",
+    "expected_escalation": false,
+    "expected_facts": ["BDT 8,625", "2 working days delivery"]
+  },
+  {
+    "id": "eval_021",
+    "query": "What is the hotline for Land service in Bangladesh?",
+    "intent": "Land Record",
+    "expected_escalation": false,
+    "expected_facts": ["16122", "land.gov.bd"]
+  },
+  {
+    "id": "eval_022",
+    "query": "How to register a marriage under Muslim Family Law in Bangladesh?",
+    "intent": "Out-of-Scope",
+    "expected_escalation": true,
+    "expected_facts": ["Out of scope for core 5 digital navigator services", "Contact local Kazi office"]
+  },
+  {
+    "id": "eval_023",
+    "query": "Check status for status ID TRADE-774912",
+    "intent": "Trade License",
+    "expected_escalation": false,
+    "expected_facts": ["TRADE-774912", "TechCraft Solutions BD", "APPROVED"]
+  },
+  {
+    "id": "eval_024",
+    "query": "What is the NID Wallet app used for?",
+    "intent": "NID",
+    "expected_escalation": false,
+    "expected_facts": ["Face verification for online registration and edit profile at services.nidw.gov.bd"]
+  },
+  {
+    "id": "eval_025",
+    "query": "What documents do I need to correct my birth certificate after 5 years?",
+    "intent": "Birth Certificate",
+    "expected_escalation": false,
+    "expected_facts": ["SSC/JSC certificate or medical assessment", "Parents NID & 17-digit birth certificates", "BDT 50 fee"]
+  }
+]

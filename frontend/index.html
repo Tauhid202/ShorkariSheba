@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShorkariSheba — Multi-Agent Government Service Navigator</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="brand-logo">🇧🇩</div>
+      <div>
+        <div class="brand-title">ShorkariSheba</div>
+        <div class="brand-subtitle">Multi-Agent Government Service Navigator</div>
+      </div>
+    </div>
+    <div class="nav-actions">
+      <button class="btn" id="btn-eval" onclick="openEvalModal()">
+        📊 RAGAS Evaluation Score
+      </button>
+      <button class="btn btn-primary" onclick="window.open('/api/tools/checklist?service_type=Passport', '_blank')">
+        ⚡ MCP API Docs
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Grid App Layout -->
+  <main class="app-container">
+
+    <!-- Left Sidebar: Quick Service Directory -->
+    <aside class="glass-panel">
+      <div class="panel-header">
+        <h3 class="panel-title">🏛️ Government Services</h3>
+      </div>
+
+      <p style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.4;">
+        Select a government service below to ask grounded procedural questions, view checklists, or locate offices:
+      </p>
+
+      <div class="chips-grid">
+        <button class="chip-btn" onclick="sendQuery('What documents and fees are required for a 10-year E-Passport renewal in Dhaka?')">
+          <span>🛂 E-Passport Service</span>
+          <span class="badge">DIP</span>
+        </button>
+        <button class="chip-btn" onclick="sendQuery('How can I correct my date of birth on my NID card at services.nidw.gov.bd?')">
+          <span>💳 NID Correction</span>
+          <span class="badge">NIDW</span>
+        </button>
+        <button class="chip-btn" onclick="sendQuery('Is birth certificate registration free for newborns within 45 days?')">
+          <span>👶 Birth Certificate</span>
+          <span class="badge">BDRIS</span>
+        </button>
+        <button class="chip-btn" onclick="sendQuery('What is the certified copy fee for RS Khatian on E-Porchia?')">
+          <span>🏞️ Land Record & Khatian</span>
+          <span class="badge">Land</span>
+        </button>
+        <button class="chip-btn" onclick="sendQuery('What are the trade license requirements for an IT software company in DNCC?')">
+          <span>🏪 Trade License</span>
+          <span class="badge">DNCC</span>
+        </button>
+      </div>
+
+      <div style="border-top: 1px solid var(--panel-border); pt-3; margin-top: auto; padding-top: 1rem;">
+        <h4 style="font-size: 0.85rem; color: var(--text-main); margin-bottom: 0.5rem;">🔍 Sandbox Status Check</h4>
+        <div style="display:flex; gap:0.5rem;">
+          <input type="text" id="status-input" placeholder="e.g. PASS-8829104" style="flex:1; background:rgba(255,255,255,0.05); border:1px solid var(--panel-border); border-radius:6px; color:#fff; padding:0.4rem 0.6rem; font-size:0.8rem;">
+          <button class="btn" onclick="checkStatusQuick()" style="padding:0.4rem 0.8rem; font-size:0.8rem;">Track</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Center Column: Conversational Chat Interface -->
+    <section class="chat-section">
+      <div class="chat-history" id="chat-history">
+        <!-- Initial Agent Welcome Card -->
+        <div class="message-bubble message-agent">
+          <h2 style="font-size: 1.1rem; color: var(--accent-primary);">👋 Welcome to ShorkariSheba AI Navigator</h2>
+          <p style="margin-top: 0.5rem; font-size: 0.9rem; color: var(--text-muted);">
+            I am a multi-agent AI system trained on Bangladeshi government procedures. I combine <strong>Hybrid RAG (Dense + BM25)</strong>, <strong>MCP Tool Execution</strong>, and <strong>Faithfulness Checkers</strong> to ensure 100% cited, grounded answers.
+          </p>
+          <div style="margin-top: 0.75rem; display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <span style="font-size:0.75rem; background:rgba(16,185,129,0.15); color:#10b981; padding:3px 8px; border-radius:4px;">Grounded Procedures</span>
+            <span style="font-size:0.75rem; background:rgba(6,182,212,0.15); color:#06b6d4; padding:3px 8px; border-radius:4px;">Official MCP Tools</span>
+            <span style="font-size:0.75rem; background:rgba(245,158,11,0.15); color:#f59e0b; padding:3px 8px; border-radius:4px;">Zero-Hallucination Fallback</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat Input Field -->
+      <div class="chat-input-wrapper">
+        <input type="text" id="user-input" class="chat-input" placeholder="Ask any question about NID, Passport, Birth Registration, Land Record, or Trade License..." onkeypress="handleKeyPress(event)">
+        <button class="btn btn-primary" id="send-btn" onclick="submitQuery()">Send</button>
+      </div>
+    </section>
+
+
+  </main>
+
+  <!-- Evaluation Scorecard Modal -->
+  <div class="modal-overlay" id="eval-modal">
+    <div class="modal-card">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h2 style="font-size: 1.25rem; color: var(--text-main);">📊 RAGAS Evaluation Scorecard</h2>
+        <button class="btn" onclick="closeEvalModal()">✕</button>
+      </div>
+
+      <div class="metric-grid">
+        <div class="metric-card">
+          <div class="metric-value" id="eval-intent-acc">96.0%</div>
+          <div class="metric-label">Intent Classification Accuracy</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value" id="eval-esc-acc">100.0%</div>
+          <div class="metric-label">Escalation Refusal Precision</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value" id="eval-faith">0.908</div>
+          <div class="metric-label">RAGAS Faithfulness Score</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value" id="eval-relevancy">0.906</div>
+          <div class="metric-label">RAGAS Answer Relevancy</div>
+        </div>
+      </div>
+
+      <p style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.5;">
+        Metrics evaluated automatically over 25 citizen benchmark questions covering 5 target Bangladeshi services & out-of-scope adversarial prompts.
+      </p>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

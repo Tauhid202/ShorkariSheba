@@ -1,0 +1,79 @@
+{
+  "NID-2026-88412": {
+    "service_type": "NID",
+    "tracking_id": "NID-2026-88412",
+    "applicant_name": "Rafiqul Islam",
+    "district": "Dhaka",
+    "status": "APPROVED",
+    "current_stage": "Smart Card Printing Completed",
+    "submission_date": "2026-08-01",
+    "estimated_completion": "2026-08-28",
+    "remarks": "Your revised Smart Card is ready for collection at Agargaon Election Office."
+  },
+  "NID-2026-99104": {
+    "service_type": "NID",
+    "tracking_id": "NID-2026-99104",
+    "applicant_name": "Nusrat Jahan",
+    "district": "Chittagong",
+    "status": "PENDING_VERIFICATION",
+    "current_stage": "Document Verification at Upazila Office",
+    "submission_date": "2026-08-15",
+    "estimated_completion": "2026-09-05",
+    "remarks": "Additional SSC certificate copy requested. Please upload via NID portal."
+  },
+  "PASS-8829104": {
+    "service_type": "Passport",
+    "tracking_id": "PASS-8829104",
+    "applicant_name": "Tanvir Hasan",
+    "district": "Dhaka",
+    "status": "POLICE_VERIFICATION",
+    "current_stage": "Police Special Branch Verification In-Progress",
+    "submission_date": "2026-08-10",
+    "estimated_completion": "2026-08-30",
+    "remarks": "Police report clearance pending from Mirpur PS."
+  },
+  "PASS-7730192": {
+    "service_type": "Passport",
+    "tracking_id": "PASS-7730192",
+    "applicant_name": "Farhana Ahmed",
+    "district": "Sylhet",
+    "status": "READY_FOR_DELIVERY",
+    "current_stage": "Passport Shipped to Sylhet RPO",
+    "submission_date": "2026-08-02",
+    "estimated_completion": "2026-08-26",
+    "remarks": "Bring original NID and delivery slip to collect your 64-page 10-year E-Passport."
+  },
+  "BIRTH-994012": {
+    "service_type": "Birth Certificate",
+    "tracking_id": "BIRTH-994012",
+    "applicant_name": "Amina Khatun",
+    "district": "Rajshahi",
+    "status": "ISSUED",
+    "current_stage": "17-Digit Digital BRC Generated",
+    "submission_date": "2026-08-12",
+    "estimated_completion": "2026-08-20",
+    "remarks": "Digital certificate ready. Download PDF from BDRIS portal using application ID."
+  },
+  "LAND-551029": {
+    "service_type": "Land Record",
+    "tracking_id": "LAND-551029",
+    "applicant_name": "Kamrul Hossain",
+    "district": "Khulna",
+    "status": "POSTAL_DISPATCHED",
+    "current_stage": "Certified RS Khatian Mailed via BD Post",
+    "submission_date": "2026-08-18",
+    "estimated_completion": "2026-08-27",
+    "remarks": "Postal Tracking ID: EG882910444BD. Delivery within 2 business days."
+  },
+  "TRADE-774912": {
+    "service_type": "Trade License",
+    "tracking_id": "TRADE-774912",
+    "applicant_name": "TechCraft Solutions BD",
+    "district": "Dhaka",
+    "status": "APPROVED",
+    "current_stage": "E-Trade License QR Generated",
+    "submission_date": "2026-08-20",
+    "estimated_completion": "2026-08-25",
+    "remarks": "E-Trade license issued for FY 2026-2027. Printable copy available in DNCC portal."
+  }
+}

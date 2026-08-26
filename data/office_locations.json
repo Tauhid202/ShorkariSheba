@@ -1,0 +1,187 @@
+{
+  "Dhaka": {
+    "NID": {
+      "office_name": "Agargaon Regional NID & Election Office",
+      "address": "Nirbchan Bhaban, Agargaon, Sher-e-Bangla Nagar, Dhaka-1207",
+      "helpline": "105",
+      "email": "dhaka.nid@nidw.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 4:00 PM"
+    },
+    "Passport": {
+      "office_name": "Regional Passport Office, Agargaon / Uttara",
+      "address": "E-7, Agargaon, Dhaka-1207 / Sector 14, Uttara, Dhaka",
+      "helpline": "16445",
+      "email": "rpo.agargaon@dip.gov.bd",
+      "working_hours": "Sun - Thu: 8:30 AM - 3:30 PM"
+    },
+    "Birth Certificate": {
+      "office_name": "DNCC / DSCC City Corporation Zone Office",
+      "address": "Gulshan Center Point (DNCC) / Nagar Bhaban, Fulbaria (DSCC), Dhaka",
+      "helpline": "333",
+      "email": "info@dncc.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 5:00 PM"
+    },
+    "Land Record": {
+      "office_name": "Dhaka Collectorate & District Land Registry Office",
+      "address": "Court House Street, Kotwali, Old Dhaka-1100",
+      "helpline": "16122",
+      "email": "dc.dhaka@land.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 5:00 PM"
+    },
+    "Trade License": {
+      "office_name": "Dhaka North / South City Corporation Zonal Office",
+      "address": "Zone 1 to 5 Zonal Offices, DNCC / DSCC Dhaka",
+      "helpline": "16106",
+      "email": "etrade@dncc.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 4:30 PM"
+    }
+  },
+  "Chittagong": {
+    "NID": {
+      "office_name": "Chittagong Regional Election Office",
+      "address": "Lalkhan Bazar, Khulshi, Chittagong",
+      "helpline": "105",
+      "email": "ctg.nid@nidw.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 4:00 PM"
+    },
+    "Passport": {
+      "office_name": "Regional Passport Office, Mansurabad",
+      "address": "Mansurabad Trunk Road, Double Mooring, Chittagong",
+      "helpline": "16445",
+      "email": "rpo.chittagong@dip.gov.bd",
+      "working_hours": "Sun - Thu: 8:30 AM - 3:30 PM"
+    },
+    "Birth Certificate": {
+      "office_name": "Chittagong City Corporation (CCC) Main Office",
+      "address": "Tigerpass, Chittagong",
+      "helpline": "333",
+      "email": "info@ccc.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 5:00 PM"
+    },
+    "Land Record": {
+      "office_name": "Chittagong Collectorate & Record Room",
+      "address": "Court Hill, Chittagong",
+      "helpline": "16122",
+      "email": "dc.chittagong@land.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 5:00 PM"
+    },
+    "Trade License": {
+      "office_name": "Chittagong City Corporation Revenue Department",
+      "address": "Anderkilla / Tigerpass Zonal Offices, Chittagong",
+      "helpline": "031-610111",
+      "email": "trade@ccc.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 4:30 PM"
+    }
+  },
+  "Sylhet": {
+    "NID": {
+      "office_name": "Sylhet District Election Office",
+      "address": "Mendoniganj, Sylhet Sadar, Sylhet",
+      "helpline": "105",
+      "email": "sylhet.nid@nidw.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 4:00 PM"
+    },
+    "Passport": {
+      "office_name": "Regional Passport Office, Sylhet",
+      "address": "Alampur, Sylhet Sadar, Sylhet-3100",
+      "helpline": "16445",
+      "email": "rpo.sylhet@dip.gov.bd",
+      "working_hours": "Sun - Thu: 8:30 AM - 3:30 PM"
+    },
+    "Birth Certificate": {
+      "office_name": "Sylhet City Corporation Nagar Bhaban",
+      "address": "Topkhana, Zindabazar, Sylhet",
+      "helpline": "333",
+      "email": "info@scc.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 5:00 PM"
+    },
+    "Land Record": {
+      "office_name": "Sylhet Collectorate Building Land Section",
+      "address": "Bandar Bazar, Sylhet Sadar",
+      "helpline": "16122",
+      "email": "dc.sylhet@land.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 5:00 PM"
+    },
+    "Trade License": {
+      "office_name": "Sylhet City Corporation Trade Section",
+      "address": "Zindabazar Nagar Bhaban, Sylhet",
+      "helpline": "0821-716942",
+      "email": "trade@scc.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 4:30 PM"
+    }
+  },
+  "Rajshahi": {
+    "NID": {
+      "office_name": "Rajshahi Regional Election Office",
+      "address": "Court Station Road, Rajshahi Sadar, Rajshahi",
+      "helpline": "105",
+      "email": "raj.nid@nidw.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 4:00 PM"
+    },
+    "Passport": {
+      "office_name": "Regional Passport Office, Rajshahi",
+      "address": "Shalbagan, Sappura, Rajshahi",
+      "helpline": "16445",
+      "email": "rpo.rajshahi@dip.gov.bd",
+      "working_hours": "Sun - Thu: 8:30 AM - 3:30 PM"
+    },
+    "Birth Certificate": {
+      "office_name": "Rajshahi City Corporation Nagar Bhaban",
+      "address": "C&B More, Rajshahi",
+      "helpline": "333",
+      "email": "info@rcc.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 5:00 PM"
+    },
+    "Land Record": {
+      "office_name": "Rajshahi Collectorate Record Room",
+      "address": "Court Building Area, Rajshahi",
+      "helpline": "16122",
+      "email": "dc.rajshahi@land.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 5:00 PM"
+    },
+    "Trade License": {
+      "office_name": "Rajshahi City Corporation License Wing",
+      "address": "Nagar Bhaban, Rajshahi",
+      "helpline": "0721-772010",
+      "email": "trade@rcc.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 4:30 PM"
+    }
+  },
+  "Khulna": {
+    "NID": {
+      "office_name": "Khulna Regional Election Office",
+      "address": "Boyra Main Road, Khulna Sadar, Khulna",
+      "helpline": "105",
+      "email": "khulna.nid@nidw.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 4:00 PM"
+    },
+    "Passport": {
+      "office_name": "Regional Passport Office, Khulna",
+      "address": "Boyra, Khulna-9000",
+      "helpline": "16445",
+      "email": "rpo.khulna@dip.gov.bd",
+      "working_hours": "Sun - Thu: 8:30 AM - 3:30 PM"
+    },
+    "Birth Certificate": {
+      "office_name": "Khulna City Corporation Nagar Bhaban",
+      "address": "KDA Avenue, Khulna",
+      "helpline": "333",
+      "email": "info@kcc.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 5:00 PM"
+    },
+    "Land Record": {
+      "office_name": "Khulna District Collectorate Office",
+      "address": "Court Road, Khulna",
+      "helpline": "16122",
+      "email": "dc.khulna@land.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 5:00 PM"
+    },
+    "Trade License": {
+      "office_name": "Khulna City Corporation Revenue Section",
+      "address": "KDA Avenue, Khulna",
+      "helpline": "041-720234",
+      "email": "trade@kcc.gov.bd",
+      "working_hours": "Sun - Thu: 9:00 AM - 4:30 PM"
+    }
+  }
+}

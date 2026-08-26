@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  shorkari-sheba:
+    build: .
+    container_name: shorkari_sheba_app
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped

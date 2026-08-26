@@ -1,0 +1,282 @@
+[
+  {
+    "chunk_id": "nid_sec_1",
+    "service_type": "NID",
+    "doc_title": "Nid Correction",
+    "section_title": "NID Correction and Re-issue Guide (Bangladesh Election Commission)",
+    "text": "# NID Correction and Re-issue Guide (Bangladesh Election Commission)",
+    "source_file": "nid_correction.md"
+  },
+  {
+    "chunk_id": "nid_sec_2",
+    "service_type": "NID",
+    "doc_title": "Nid Correction",
+    "section_title": "Overview",
+    "text": "## Overview\nThe Bangladesh Election Commission (BEC) manages the National Identity (NID) system through the NID Wing. Citizens can apply online for correction of personal information, address updates, or re-issuance of lost/damaged NID cards via `services.nidw.gov.bd`.",
+    "source_file": "nid_correction.md"
+  },
+  {
+    "chunk_id": "nid_sec_3",
+    "service_type": "NID",
+    "doc_title": "Nid Correction",
+    "section_title": "Application Categories and Types",
+    "text": "## Application Categories and Types\n- **Category A (Minor Corrections):** Spelling mistakes in name, parent names, or small address adjustments.\n- **Category B (Moderate Corrections):** Change of marital status, educational qualification, profession, or blood group.\n- **Category C (Major Corrections):** Change in Date of Birth (DOB), full name change, or major parent name change (requires board decision).\n- **Category D (Complex/Legal Corrections):** Gender change, adoption, or photo update requiring biometric re-capture.",
+    "source_file": "nid_correction.md"
+  },
+  {
+    "chunk_id": "nid_sec_4",
+    "service_type": "NID",
+    "doc_title": "Nid Correction",
+    "section_title": "Required Documents",
+    "text": "## Required Documents\n1. **Name Correction:** SSC/HSC Certificate, Online Birth Certificate (17-digit), Passport, Driving License, or Marriage Certificate (Kabinama).\n2. **Date of Birth (DOB) Correction:** SSC/JSC Certificate, Online Birth Certificate registered before 2010, Service Book/Pension Book for government staff, Passport.\n3. **Address Update:** Utility Bill copy (Electricity, Gas, Water) under applicant/head of family, Union Parishad/Ward Councilor Certificate, Land Deed/Holding Tax receipt.\n4. **Father/Mother Name Correction:** Parents' NID card, SSC Certificate, Brother/Sister's NID showing matching parent name.\n5. **Re-issue of Lost Card:** GD (General Diary) copy from the local police station, existing NID number.",
+    "source_file": "nid_correction.md"
+  },
+  {
+    "chunk_id": "nid_sec_5",
+    "service_type": "NID",
+    "doc_title": "Nid Correction",
+    "section_title": "Fee Structure & Payment",
+    "text": "## Fee Structure & Payment\nAll fees must be paid online via bKash, Nagad, Rocket, or Sonali Bank web payment.\n- **Regular Correction Fee:** BDT 230 (BDT 200 base fee + 15% VAT BDT 30).\n- **Re-issue (First Time):** BDT 230 (BDT 200 base fee + 15% VAT BDT 30).\n- **Re-issue (Second Time):** BDT 345 (BDT 300 base fee + 15% VAT BDT 45).\n- **Re-issue (Urgent):** BDT 575 (BDT 500 base fee + 15% VAT BDT 75).",
+    "source_file": "nid_correction.md"
+  },
+  {
+    "chunk_id": "nid_sec_6",
+    "service_type": "NID",
+    "doc_title": "Nid Correction",
+    "section_title": "Step-by-Step Application Process",
+    "text": "## Step-by-Step Application Process\n1. Register/Login at `services.nidw.gov.bd`.\n2. Complete face verification via the NID Wallet mobile application.\n3. Select 'Edit Profile' and select the specific field(s) needing correction.\n4. Upload high-resolution PDF/JPEG copies of required supporting documents.\n5. Pay the calculated fee through mobile banking using the application transaction reference.\n6. Submit application and download the application slip (Tracking ID).\n7. Upon approval, download the digital NID smart card PDF or collect the physical Smart Card from Upazila Election Office.",
+    "source_file": "nid_correction.md"
+  },
+  {
+    "chunk_id": "nid_sec_7",
+    "service_type": "NID",
+    "doc_title": "Nid Correction",
+    "section_title": "Official Helplines & Contact",
+    "text": "## Official Helplines & Contact\n- **National Call Center Hotline:** 105 (Dial 105 from any mobile in Bangladesh)\n- **Official Website:** https://services.nidw.gov.bd\n- **Email Support:** support@nidw.gov.bd\n- **Office Location:** NID Wing, Nirbchan Bhaban, Agargaon, Dhaka 1207.",
+    "source_file": "nid_correction.md"
+  },
+  {
+    "chunk_id": "passport_sec_1",
+    "service_type": "Passport",
+    "doc_title": "Passport Service",
+    "section_title": "E-Passport Application and Renewal Guide (Department of Immigration & Passports)",
+    "text": "# E-Passport Application and Renewal Guide (Department of Immigration & Passports)",
+    "source_file": "passport_service.md"
+  },
+  {
+    "chunk_id": "passport_sec_2",
+    "service_type": "Passport",
+    "doc_title": "Passport Service",
+    "section_title": "Overview",
+    "text": "## Overview\nThe Department of Immigration and Passports (DIP) under the Ministry of Home Affairs issues E-Passports with embedded electronic chips. Citizens can apply online via `epassport.gov.bd` without requiring manual document attestation or photograph submission in person (photos are captured digitally at the passport office).",
+    "source_file": "passport_service.md"
+  },
+  {
+    "chunk_id": "passport_sec_3",
+    "service_type": "Passport",
+    "doc_title": "Passport Service",
+    "section_title": "Passport Types & Validity Options",
+    "text": "## Passport Types & Validity Options\n- **Page Options:** 48 Pages or 64 Pages.\n- **Validity Options:** 5 Years (available to all ages) or 10 Years (available for citizens aged 18 to 65).\n- **Urgency Categories:** Regular, Express, and Super Express.",
+    "source_file": "passport_service.md"
+  },
+  {
+    "chunk_id": "passport_sec_4",
+    "service_type": "Passport",
+    "doc_title": "Passport Service",
+    "section_title": "Required Documents",
+    "text": "## Required Documents\n1. **Adults (18+ years):**\n   - Printed Application Summary & Online Registration Slip.\n   - Original Smart NID Card or 17-digit Online Birth Registration Certificate.\n   - Payment Receipt / Bank Chalan.\n   - Existing Passport (Original & Photocopy) in case of Renewal.\n2. **Minors (Under 18 years):**\n   - 17-digit Online Birth Certificate.\n   - NID copies of Father and Mother.\n   - 3R size photo with white background (for children under 6).\n3. **Government / Autonomous Organization Employees:**\n   - No Objection Certificate (NOC) or Government Order (GO) for official speed process.",
+    "source_file": "passport_service.md"
+  },
+  {
+    "chunk_id": "passport_sec_5",
+    "service_type": "Passport",
+    "doc_title": "Passport Service",
+    "section_title": "Official Fee Schedule (including 15% VAT)",
+    "text": "## Official Fee Schedule (including 15% VAT)\n### 48 Pages - 5 Years Validity:\n- Regular (15-21 working days): BDT 4,025\n- Express (7-10 working days): BDT 6,325\n- Super Express (2 working days): BDT 8,625\n\n### 48 Pages - 10 Years Validity:\n- Regular (15-21 working days): BDT 5,750\n- Express (7-10 working days): BDT 8,050\n- Super Express (2 working days): BDT 10,350\n\n### 64 Pages - 10 Years Validity:\n- Regular (15-21 working days): BDT 6,900\n- Express (7-10 working days): BDT 9,200\n- Super Express (2 working days): BDT 13,800",
+    "source_file": "passport_service.md"
+  },
+  {
+    "chunk_id": "passport_sec_6",
+    "service_type": "Passport",
+    "doc_title": "Passport Service",
+    "section_title": "Step-by-Step Procedure",
+    "text": "## Step-by-Step Procedure\n1. Go to `epassport.gov.bd` and check if E-Passport service is available in your local district/upazila.\n2. Create an account using personal email address and mobile number.\n3. Fill out the multi-stage online application form carefully matching your Smart NID data.\n4. Select passport size (48 or 64 pages) and validity duration (5 or 10 years).\n5. Choose delivery type (Regular, Express, or Super Express) and make online payment via A-Challan / BKash / Nagad / Sonali Bank.\n6. Schedule biometrics appointment at your designated Regional Passport Office (RPO).\n7. Visit RPO on appointment day with printed slip, original NID, and old passport for biometric capture (fingerprints, iris scan, photo).\n8. Track application status online using Application ID / Enrollment ID.",
+    "source_file": "passport_service.md"
+  },
+  {
+    "chunk_id": "passport_sec_7",
+    "service_type": "Passport",
+    "doc_title": "Passport Service",
+    "section_title": "Helplines & Official Contact",
+    "text": "## Helplines & Official Contact\n- **Department of Immigration & Passports Call Center:** 16445 (Inside BD) / +8809666716445 (International)\n- **Official Portal:** https://epassport.gov.bd\n- **Head Office Address:** E-7, Agargaon, Sher-e-Bangla Nagar, Dhaka-1207.",
+    "source_file": "passport_service.md"
+  },
+  {
+    "chunk_id": "birth certificate_sec_1",
+    "service_type": "Birth Certificate",
+    "doc_title": "Birth Certificate",
+    "section_title": "Birth Registration & Certificate Guide (BDRIS - Office of the Registrar General)",
+    "text": "# Birth Registration & Certificate Guide (BDRIS - Office of the Registrar General)",
+    "source_file": "birth_certificate.md"
+  },
+  {
+    "chunk_id": "birth certificate_sec_2",
+    "service_type": "Birth Certificate",
+    "doc_title": "Birth Certificate",
+    "section_title": "Overview",
+    "text": "## Overview\nBirth Registration is mandatory in Bangladesh under the Birth and Death Registration Act, 2004. Digital 17-digit Birth Registration Certificates (BRC) are issued by the Office of the Registrar General, Birth and Death Registration (BDRIS) through `bdris.gov.bd`.",
+    "source_file": "birth_certificate.md"
+  },
+  {
+    "chunk_id": "birth certificate_sec_3",
+    "service_type": "Birth Certificate",
+    "doc_title": "Birth Certificate",
+    "section_title": "Purpose & Requirements",
+    "text": "## Purpose & Requirements\nA 17-digit digital birth certificate is required for school admission, passport application, NID card issuance, marriage registration, land registration, and trade license acquisition.",
+    "source_file": "birth_certificate.md"
+  },
+  {
+    "chunk_id": "birth certificate_sec_4",
+    "service_type": "Birth Certificate",
+    "doc_title": "Birth Certificate",
+    "section_title": "Documents Needed",
+    "text": "## Documents Needed\n1. **For Newborns (Within 45 Days):**\n   - Hospital Discharge Certificate or EPI Vaccination Card copy.\n   - 17-Digit Digital Birth Registration Certificates of both Father and Mother.\n   - NID copies of Father and Mother.\n   - Recent Holding Tax Receipt or Utility Bill copy for address verification.\n2. **For Children / Adults Registered After 5 Years:**\n   - SSC Certificate / JSC Certificate / Medical Assessment Certificate from MBBS doctor.\n   - Parents' NID and 17-digit digital birth certificates.\n   - Holding tax receipt of current residence.\n3. **For Information Correction:**\n   - Existing 17-digit Birth Certificate.\n   - SSC/JSC certificate, NID card, or passport showing correct information.\n   - Union Parishad Chairman / Ward Councilor endorsement letter.",
+    "source_file": "birth_certificate.md"
+  },
+  {
+    "chunk_id": "birth certificate_sec_5",
+    "service_type": "Birth Certificate",
+    "doc_title": "Birth Certificate",
+    "section_title": "Government Fee Schedule",
+    "text": "## Government Fee Schedule\n- **Registration within 45 days of birth:** FREE of charge.\n- **Registration between 46 days to 5 years:** BDT 25.\n- **Registration after 5 years of age:** BDT 50.\n- **Certificate Correction / English Translation Copy:** BDT 50 (within country) / USD 1 (abroad).",
+    "source_file": "birth_certificate.md"
+  },
+  {
+    "chunk_id": "birth certificate_sec_6",
+    "service_type": "Birth Certificate",
+    "doc_title": "Birth Certificate",
+    "section_title": "Step-by-Step Procedure",
+    "text": "## Step-by-Step Procedure\n1. Visit `bdris.gov.bd` and click on 'Apply for New Birth Registration'.\n2. Select the office location where you reside (Union Parishad, Pourashava, or City Corporation Zone Office).\n3. Fill in child's name in both Bangla and English, date of birth, place of birth, and parents' details (enter 17-digit BRC numbers of parents).\n4. Upload required hospital certificate and holding tax proof.\n5. Submit application and print the generated PDF Application Form (Application ID).\n6. Pay fee online or via treasury challan at Union Parishad/City Corporation office.\n7. Submit printed application form along with original documents to the relevant local registrar office within 15 days.\n8. Receive SMS notification and collect signed digital birth certificate.",
+    "source_file": "birth_certificate.md"
+  },
+  {
+    "chunk_id": "birth certificate_sec_7",
+    "service_type": "Birth Certificate",
+    "doc_title": "Birth Certificate",
+    "section_title": "Helpline & Official Contact",
+    "text": "## Helpline & Official Contact\n- **Government Citizen Helpline:** 333 (Press 333 for Local Government Services)\n- **Official Website:** https://bdris.gov.bd\n- **Office Location:** Transport Pool Bhaban (9th Floor), Secretariat Link Road, Dhaka 1000.",
+    "source_file": "birth_certificate.md"
+  },
+  {
+    "chunk_id": "land record_sec_1",
+    "service_type": "Land Record",
+    "doc_title": "Land Record",
+    "section_title": "Land Record, Khatian Verification & E-Porchia Guide (Ministry of Land)",
+    "text": "# Land Record, Khatian Verification & E-Porchia Guide (Ministry of Land)",
+    "source_file": "land_record.md"
+  },
+  {
+    "chunk_id": "land record_sec_2",
+    "service_type": "Land Record",
+    "doc_title": "Land Record",
+    "section_title": "Overview",
+    "text": "## Overview\nThe Ministry of Land, Government of Bangladesh, provides digital land services through `land.gov.bd` and `eporchia.gov.bd`. Citizens can search, verify, and request certified copies of survey Khatians (CS, SA, RS, BS, City Survey) as well as submit Online Namjari (Land Mutation) applications.",
+    "source_file": "land_record.md"
+  },
+  {
+    "chunk_id": "land record_sec_3",
+    "service_type": "Land Record",
+    "doc_title": "Land Record",
+    "section_title": "Types of Survey Khatians & Records",
+    "text": "## Types of Survey Khatians & Records\n- **CS Khatian (Cadastral Survey):** First nationwide land survey conducted between 1888 and 1940.\n- **SA Khatian (State Acquisition):** Prepared after State Acquisition Act 1950.\n- **RS Khatian (Revisional Survey):** Conducted to update CS/SA errors.\n- **BS / City Survey Khatian:** Latest automated modern digital survey records.\n- **Namjari (Mutation Khatian):** Updated ownership record after purchasing land or receiving inheritance.",
+    "source_file": "land_record.md"
+  },
+  {
+    "chunk_id": "land record_sec_4",
+    "service_type": "Land Record",
+    "doc_title": "Land Record",
+    "section_title": "Required Documents",
+    "text": "## Required Documents\n1. **Online Khatian Copy Request:**\n   - District, Upazila, Mouza name, and Khatian Number or Dag (Plot) Number.\n   - NID card details and mobile number.\n2. **Namjari / Mutation Application:**\n   - Original Registered Deed (Sub-Kabin/Dalil copy).\n   - Previous Survey Khatian copy.\n   - Latest Land Development Tax Receipt (Bhumi Unnayan Kar / Khajana Dakhila).\n   - Applicant's NID copy & Passport size photograph.\n   - Inheritance Certificate (Waris Sanad) if land acquired by succession.",
+    "source_file": "land_record.md"
+  },
+  {
+    "chunk_id": "land record_sec_5",
+    "service_type": "Land Record",
+    "doc_title": "Land Record",
+    "section_title": "Fee Structure",
+    "text": "## Fee Structure\n- **Khatian Online Search / Viewing:** FREE of charge.\n- **Certified Hardcopy Khatian Fee:** BDT 100 (Court fee & copying fee) + BDT 40 Postal Delivery Charge (Total: BDT 140 nationwide via Bangladesh Post).\n- **Namjari (Mutation) Fees:**\n  - Application Fee: BDT 20\n  - Notice Issue Fee: BDT 50\n  - Record Correction Fee: BDT 1,000\n  - Mutation Khatian Fee: BDT 100\n  - **Total Namjari Government Fee:** BDT 1,170 (Fixed by law; no extra payment allowed).",
+    "source_file": "land_record.md"
+  },
+  {
+    "chunk_id": "land record_sec_6",
+    "service_type": "Land Record",
+    "doc_title": "Land Record",
+    "section_title": "Step-by-Step Procedure for E-Porchia Khatian",
+    "text": "## Step-by-Step Procedure for E-Porchia Khatian\n1. Visit `eporchia.gov.bd` or `land.gov.bd`.\n2. Select Division -> District -> Upazila -> Mouza.\n3. Select Survey Type (CS, SA, RS, BS, City Survey).\n4. Enter Khatian Number or Dag Number or Owner Name to search record.\n5. Click 'Apply for Certified Copy'.\n6. Choose delivery method: Counter Collection or Postal Delivery to residential address.\n7. Pay BDT 140 online via bKash, Nagad, or credit card.\n8. Receive tracked postal packet containing official stamped Certified Copy within 7-10 business days.",
+    "source_file": "land_record.md"
+  },
+  {
+    "chunk_id": "land record_sec_7",
+    "service_type": "Land Record",
+    "doc_title": "Land Record",
+    "section_title": "Official Helplines & Contact",
+    "text": "## Official Helplines & Contact\n- **Land Service National Call Center:** 16122 (Available 24/7 inside BD) / +8809612316122 (Overseas)\n- **Official Website:** https://land.gov.bd & https://eporchia.gov.bd\n- **Office Location:** Ministry of Land, Building 4, Bangladesh Secretariat, Dhaka.",
+    "source_file": "land_record.md"
+  },
+  {
+    "chunk_id": "trade license_sec_1",
+    "service_type": "Trade License",
+    "doc_title": "Trade License",
+    "section_title": "Trade License Application & Renewal Guide (Local Government Division)",
+    "text": "# Trade License Application & Renewal Guide (Local Government Division)",
+    "source_file": "trade_license.md"
+  },
+  {
+    "chunk_id": "trade license_sec_2",
+    "service_type": "Trade License",
+    "doc_title": "Trade License",
+    "section_title": "Overview",
+    "text": "## Overview\nUnder the Local Government (City Corporation) Act 2009 and Pourashava Act 2009, any person or entity conducting commercial business in Bangladesh must obtain a valid Trade License from the local local government authority (City Corporation, Pourashava, or Union Parishad).",
+    "source_file": "trade_license.md"
+  },
+  {
+    "chunk_id": "trade license_sec_3",
+    "service_type": "Trade License",
+    "doc_title": "Trade License",
+    "section_title": "Types of Businesses Covered",
+    "text": "## Types of Businesses Covered\n- Commercial retail stores & shops.\n- IT / E-Commerce / Software companies.\n- Restaurants & Food Outlets.\n- Import / Export & Trading businesses.\n- Manufacturing & Industrial units.",
+    "source_file": "trade_license.md"
+  },
+  {
+    "chunk_id": "trade license_sec_4",
+    "service_type": "Trade License",
+    "doc_title": "Trade License",
+    "section_title": "Required Documents",
+    "text": "## Required Documents\n1. **General Business / Propriorship:**\n   - Completed Trade License Application Form.\n   - Applicant's NID copy & 3 copies Passport Size Photographs.\n   - Office Rental Agreement (Chuktipatra) or Property Ownership Document (Holding Tax Receipt).\n   - E-TIN (Tax Identification Number) Certificate.\n2. **Partnership Firm:**\n   - Partnership Agreement (Notarized on BDT 300 stamp paper).\n3. **Limited Company (PLC / Ltd):**\n   - Certificate of Incorporation (from RJSC - Registrar of Joint Stock Companies).\n   - Memorandum of Association (MoA) & Articles of Association (AoA).\n   - Managing Director's NID & Photos.\n4. **Special Category Clearances (If applicable):**\n   - Fire License (for factories, restaurants, chemical storage).\n   - Environmental Clearance Certificate (from DoE for manufacturing).\n   - Drug License (for pharmacies and healthcare stores).",
+    "source_file": "trade_license.md"
+  },
+  {
+    "chunk_id": "trade license_sec_5",
+    "service_type": "Trade License",
+    "doc_title": "Trade License",
+    "section_title": "Fee Structure",
+    "text": "## Fee Structure\nFees vary based on business type, capitalization, and local authority jurisdiction:\n- **Union Parishad / Rural Commercial:** BDT 500 - BDT 2,000.\n- **Pourashava / Small Town:** BDT 1,000 - BDT 5,000.\n- **City Corporation (DNCC, DSCC, CCC, etc.):**\n  - IT / Software / Consultancy: BDT 3,000 - BDT 5,000\n  - Retail Shop: BDT 2,000 - BDT 4,000\n  - Import / Export / Manufacturing: BDT 8,000 - BDT 20,000+\n  - **Surcharges:** 15% VAT + Signboard Tax (BDT 500 - BDT 1,500) + Book/Form Fee (BDT 200 - BDT 500).",
+    "source_file": "trade_license.md"
+  },
+  {
+    "chunk_id": "trade license_sec_6",
+    "service_type": "Trade License",
+    "doc_title": "Trade License",
+    "section_title": "Step-by-Step Procedure",
+    "text": "## Step-by-Step Procedure\n1. Determine local jurisdiction authority (DNCC/DSCC for Dhaka, CCC for Chittagong, local Pourashava/UP).\n2. For Dhaka City Corporation (DNCC/DSCC), visit the online portal `etradelicense.gov.bd` or `dncc.gov.bd`.\n3. Fill out the digital application form and select the exact business activity category code.\n4. Upload NID, E-TIN, rental agreement, and photo.\n5. Online fee calculation will be generated including VAT and Signboard tax.\n6. Make payment through mobile wallet (bKash/Nagad) or Sonali Bank online gateway.\n7. Print the digital E-Trade License containing official QR code and seal.\n8. Trade licenses are valid for 1 fiscal year (July 1 to June 30) and must be renewed annually before September 30 to avoid 10% penalty fee.",
+    "source_file": "trade_license.md"
+  },
+  {
+    "chunk_id": "trade license_sec_7",
+    "service_type": "Trade License",
+    "doc_title": "Trade License",
+    "section_title": "Official Helplines & Contact",
+    "text": "## Official Helplines & Contact\n- **Dhaka North City Corporation (DNCC) Hotline:** 16106\n- **Dhaka South City Corporation (DSCC) Hotline:** 02-9556014\n- **Local Government Division Hotline:** 333\n- **Official E-Trade License Portal:** https://etradelicense.gov.bd",
+    "source_file": "trade_license.md"
+  }
+]
